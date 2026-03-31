@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Hover Phishing Checker",
+  "version": "1.0",
+  "description": "Checks if a link is safe when hovering",
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

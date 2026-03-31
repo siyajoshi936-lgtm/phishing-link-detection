@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phishing Link Test Page</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+        a {
+            display: block;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>🔍 Phishing Link Test Page</h2>
+<p>Hover over the links below to test your extension.</p>
+
+<h3>⚠️ Suspicious Links (Should show PHISHING)</h3>
+
+<a href="http://192.168.0.1/login">IP Address Link</a>
+
+<a href="http://secure-bank.com@malicious-site.com">
+    @ Symbol Attack
+</a>
+
+<a href="http://example.com/account/verify/security/update/login/details/password/reset">
+    Long URL Attack
+</a>
+
+<a href="http://fakebank.com/login/verify-account">
+    Login Keyword Attack
+</a>
+
+<a href="http://secure-payments.com">
+    No HTTPS Link
+</a>
+
+<a href="https://bit.ly/3FakeLink">
+    Shortened URL
+</a>
+
+<a href="http://login.bank.secure.verify.fake.com">
+    Subdomain Attack
+</a>
+
+<hr>
+
+<h3>✅ Safe Links (Should show SAFE)</h3>
+
+<a href="https://google.com">Google</a>
+
+<a href="https://wikipedia.org">Wikipedia</a>
+
+<a href="https://github.com">GitHub</a>
+
+<a href="https://openai.com">OpenAI</a>
+
+</body>
+</html>
